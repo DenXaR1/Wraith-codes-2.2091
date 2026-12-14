@@ -1,3 +1,7 @@
+# 1.6.0
+- Updated to Geode v6.1.0 for GD 2.2091
+- Popup now uses the Geode v6 `Popup::init` background
+
 # 1.5.0
 - Adjusted popup to look as good as possible
 - Added more sources

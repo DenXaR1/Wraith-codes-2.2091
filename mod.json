@@ -1,14 +1,14 @@
 {
-	"geode": "5.4.1",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081",
-		"android": "2.2081"
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091",
+		"android": "2.2091"
 	},
 	"id": "dulak.wraith-help",
 	"name": "Wraith Helper",
-	"version": "1.5.0",
+	"version": "1.6.0",
 	"developer": "Dulak",
 	"description": "Wraith codes tracker",
 	"links": {
@@ -17,7 +17,7 @@
 		"community": "https://discord.gg/CQFyRJDP5y"
     },
 	"dependencies": {
-        "geode.node-ids": ">=1.21.1"
+        "geode.node-ids": ">=1.23.0"
     },
 	"issues": {
 		"info": "Submit problems on repo page (github) or @dulakgg on Discord.",
