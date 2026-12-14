@@ -35,7 +35,7 @@ protected:
     }
 
     bool init() {
-        if (!Popup::init(330.f, 270.f)) return false;
+        if (!Popup::init(330.f, 270.f, "GJ_square07.png")) return false;
         
         this->setTitle("Wraith Helper");
 
@@ -184,7 +184,7 @@ protected:
                 auto body = res.string().unwrapOr("");
                 auto parsed = matjson::parse(body);
                 if (!parsed) {
-                    log::error("JSON failed (interesting, reset your dns pls)): {}", parsed.unwrapErr());
+                    log::error("JSON failed (interesting, reset your dns pls)): {}", parsed.unwrapErr().message);
                     return;
                 }
                 auto json = parsed.unwrap();
@@ -307,7 +307,6 @@ protected:
 public:
     static WraithHelperPopup* create() {
         auto ret = new WraithHelperPopup();
-        ret->m_bgSprite = NineSlice::create("GJ_square07.png");
         if (ret->init()) {
             ret->autorelease();
             return ret;
